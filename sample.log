@@ -1,0 +1,5 @@
+INFO Server started
+WARN Slow query
+ERROR Payment timed out
+INFO Job accepted
+not a log entry
